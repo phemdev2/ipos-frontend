@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of Modern POS System",
+  "description": "A professional Point of Sale application featuring product management, cart handling, and multiple payment methods.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
